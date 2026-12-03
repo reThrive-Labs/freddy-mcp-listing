@@ -1,0 +1,11 @@
+{
+  "name": "freddy",
+  "version": "1.1.0",
+  "description": "Your health and performance memory: 100+ sources and your lab results, for any AI app.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "freddy": {
+      "httpUrl": "https://freddy.coach/mcp"
+    }
+  }
+}

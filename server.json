@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "coach.freddy/freddy",
+  "title": "freddy",
+  "description": "Your health and performance memory: 100+ sources and your lab results, for any AI app.",
+  "version": "1.1.0",
+  "websiteUrl": "https://freddy.coach/?utm_source=mcp-registry&utm_medium=mcp-directory&utm_campaign=listings",
+  "repository": {
+    "url": "https://github.com/reThrive-Labs/freddy-mcp-listing",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/reThrive-Labs/freddy-mcp-listing/main/assets/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://freddy.coach/mcp"
+    }
+  ]
+}

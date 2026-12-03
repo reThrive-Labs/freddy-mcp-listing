@@ -1,0 +1,29 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "freddy",
+  "version": "1.1.0",
+  "description": "Your health and performance memory: 100+ sources and your lab results, for any AI app.",
+  "author": {
+    "name": "reThrive Labs LLC",
+    "email": "support@freddy.coach",
+    "url": "https://freddy.coach"
+  },
+  "homepage": "https://freddy.coach/?utm_source=hermes&utm_medium=mcp-directory&utm_campaign=listings",
+  "repository": "https://github.com/reThrive-Labs/freddy-mcp-listing",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "health",
+    "fitness",
+    "training",
+    "wearables",
+    "garmin",
+    "oura",
+    "apple-health",
+    "health-connect",
+    "lab-results",
+    "intervals-icu"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}

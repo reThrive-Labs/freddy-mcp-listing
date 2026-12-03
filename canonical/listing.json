@@ -1,0 +1,38 @@
+{
+  "name": "freddy",
+  "title": "freddy",
+  "registryName": "coach.freddy/freddy",
+  "version": "1.1.0",
+  "short": "Your health and performance memory: 100+ sources and your lab results, for any AI app.",
+  "server": "https://freddy.coach/mcp",
+  "site": "https://freddy.coach/",
+  "repo": "https://github.com/reThrive-Labs/freddy-mcp-listing",
+  "iconPath": "assets/icon.png",
+  "iconUrl": "https://raw.githubusercontent.com/reThrive-Labs/freddy-mcp-listing/main/assets/icon.png",
+  "author": {
+    "name": "reThrive Labs LLC",
+    "email": "support@freddy.coach",
+    "url": "https://freddy.coach"
+  },
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "health",
+    "fitness",
+    "training",
+    "wearables",
+    "garmin",
+    "oura",
+    "apple-health",
+    "health-connect",
+    "lab-results",
+    "intervals-icu"
+  ],
+  "glamaMaintainers": [
+    "tom-tms"
+  ],
+  "utm": {
+    "medium": "mcp-directory",
+    "campaign": "listings"
+  }
+}
